@@ -19,3 +19,4 @@ $y = 5;
 echo "valor de X: $x <br>";
 echo "valor de Y: $y <br><br>";
 echo "Resultado: " . calcularFormula($x, $y);
+?>
